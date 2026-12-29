@@ -14,8 +14,8 @@ https://zhuticheer.github.io/dawang-shuabao-official-site/
 | feature-3.webp | yellow-heart.webp | 144×144 | 12578 |
 | shot-1.webp | shot01.webp | 880×1760 | 269112 |
 | shot-2.webp | shot03.webp | 880×1760 | 189990 |
-| shot-3.webp | shot04.webp | 880×1760 | 218178 |
+| shot-3.webp | shot04.webp | 880×1760 | 241726 |
 | shot-4.webp | shot06.webp | 880×1760 | 347406 |
-| gameplay.mp4 | gameplay.mp4 | 视频 | 13079832 |
-| video-poster.webp | poster.webp | 720×1350 | 229648 |
+| gameplay.mp4 | gameplay.mp4 | 视频 | 6890858 |
+| video-poster.webp | poster.webp | 440×880 | 151392 |
 | wood.webp | 木纹.webp | 900×165 | 8422 |
