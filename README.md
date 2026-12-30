@@ -18,4 +18,5 @@ https://zhuticheer.github.io/dawang-shuabao-official-site/
 | shot-4.webp | shot06.webp | 880×1760 | 347406 |
 | gameplay.mp4 | gameplay.mp4 | 视频 | 6890858 |
 | video-poster.webp | poster.webp | 440×880 | 151392 |
+| qr-1.png | taptap.png | 512×512 | 12721 |
 | wood.webp | 木纹.webp | 900×165 | 8422 |

@@ -29,6 +29,10 @@ body{background-color:#fff0d3;background-image:radial-gradient(ellipse at 50% 15
 .shot{box-shadow:0 7px 14px #16090260}
 figcaption strong,.screens-section .eyebrow{color:#ffd288}
 .download-section{background:linear-gradient(100deg,#e7be7d,#f7db9d 55%,#edd09e)}
+.download-action>div{display:flex;align-items:center;gap:24px}
+.download-qr{width:152px;max-width:100%;height:auto;background:white;padding:12px;border-radius:10px;margin:0}
+@media(max-width:760px){.download-action>div{flex-direction:column;gap:16px}}
+@media(max-width:600px){.download-action{grid-column:1/-1;justify-content:center}}
 .lightbox::backdrop{background:#1f0c06ec}
 .button:focus-visible,button:focus-visible,a:focus-visible,video:focus-visible{outline-color:#f29036}
 @media(min-width:901px){.hero picture{max-width:min(1600px,calc((100svh - 174px)*1.77778));min-width:860px;margin-inline:auto}.hero{background:radial-gradient(ellipse at center,#925c35,#28170f 78%)}}
